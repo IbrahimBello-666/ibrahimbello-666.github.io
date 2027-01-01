@@ -53,7 +53,7 @@ export default function Home() {
 
       <section className="hero section-wrap" id="home">
         <div className="hero-copy">
-          <div className="availability"><span className="live-dot" /> OPEN TO OPPORTUNITIES <span className="availability-sep">·</span> BUNGUDU, NIGERIA</div>
+          <div className="availability"><span className="live-dot" /> OPEN TO OPPORTUNITIES <span className="availability-sep">•</span> NIGERIA</div>
           <h1>Building reliable<br />systems for a<br /><span>connected world.</span></h1>
           <p className="hero-intro">I’m <strong>Ibrahim Bello</strong> — a Computer Science graduate with hands-on experience in ISP network operations and full-stack web development.</p>
           <div className="role-line">FOCUSING ON <span key={roleIndex} className="role-word">{roles[roleIndex]}</span><span className="role-cursor">_</span></div>
