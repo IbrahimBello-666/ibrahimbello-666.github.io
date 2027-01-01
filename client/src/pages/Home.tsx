@@ -35,7 +35,7 @@ export default function Home(){
     <div className="actions"><a className="btn" href="#work">Explore my work ↗</a><a className="btn ghost" href="#contact">Get in touch ↗</a></div>
     <small>📍 Bungudu, Zamfara &nbsp; ✓ Practical, hands-on experience</small>
    </div>
-   <div className="photoWrap"><div className="arch"/><img src="/profile.jpg" alt="Ibrahim Bello"/><span className="badge b1">NETWORKS</span><span className="badge b2">CODE</span><span className="badge b3">SECURITY</span></div>
+   <div className="photoWrap"><div className="arch"/><img src="/1798779360993.png" alt="Ibrahim Bello"/><span className="badge b1">NETWORKS</span><span className="badge b2">CODE</span><span className="badge b3">SECURITY</span></div>
   </section>
 
   <section className="strip reveal"><span>A PRACTICAL APPROACH</span><h2>Networks that stay up.<br/><em>Software that moves forward.</em></h2></section>
