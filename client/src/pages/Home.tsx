@@ -7,7 +7,7 @@ const doors=[
  {id:"story",no:"04",label:"LEARNING BY DOING",title:"Networking Intern (SIWES)",color:"#f26a1b",text:"Supported day-to-day ISP operations, client connectivity and network expansion with a hands-on team at MegaMore Wireless Broadband."}];
 const projects=[
  {type:"CYBERSECURITY • NETWORKING",title:"Preventing Denial of Service Attacks",text:"Research into effective network-protection methods, paired with a denial-of-service monitoring screen designed to support visibility and response.",result:"80%",note:"reported mitigation success in project work"},
- {type:"ANIMATION · DOCUMENTATION",title:"Eye-tracking animation",text:"An exploration of expressive interaction, documented on Hashnode.",link:"https://hashnode.com/@Ibrahimbello",cta:"Read on Hashnode"},
+ {type:"ANIMATION · DOCUMENTATION",title:"Eye-tracking animation",text:"An exploration of expressive interaction, documented on Hashnode.",link:"https://hashnode.com/@ibrahimbello",cta:"Read on Hashnode"},
  {type:"FULL-STACK · PHP / MYSQL",title:"Social platform & web builds",text:"Built and managed a social networking platform on XAMPP, alongside web projects using PHP, MySQL, HTML, CSS, JavaScript and jQuery.",link:"https://github.com/IbrahimBello-666",cta:"Explore GitHub"}];
 const skills=[
  ["Development","Python, PHP, SQL, JavaScript, HTML, CSS, jQuery, Full-stack web development"],
@@ -88,9 +88,9 @@ export default function Home(){
    <p className="eyebrow">AVAILABLE FOR THE RIGHT OPPORTUNITY</p>
    <h2>Have a technical<br/>challenge? <em>Let's connect.</em></h2>
    <p>Open to roles and collaborations across network operations, cybersecurity and software development.</p>
-   <div className="actions"><a className="btn light" href="mailto:ibraheembello31@gmail.com">Start a conversation ↗</a><a className="btn ghost" href="https://github.com/IbrahimBello-666" target="_blank" rel="noreferrer">See GitHub ↗</a></div>
+   <div className="actions"><a className="btn light" href="mailto:ibraheembello31@gmail.com">Start a conversation ↗</a><a className="btn ghost" href="https://github.com/ibrahimBello-666" target="_blank" rel="noreferrer">See GitHub ↗</a></div>
    <div className="details"><a href="mailto:ibraheembello31@gmail.com">ibraheembello31@gmail.com</a><a href="tel:+2348108450264">+234 810 845 0264</a><a href="tel:+2348115058266">+234 811 505 8266</a><span>Bungudu, Zamfara</span></div>
   </section>
-  <footer><b>IB· IBRAHIM BELLO</b><span>NETWORKS • SOFTWARE • SECURITY</span><span>BUILT WITH 🤍 • BUNGUDU, NIGERIA</span><a href="https://hashnode.com/@Ibrahimbello" target="_blank" rel="noreferrer">Hashnode ↗</a><span>© {new Date().getFullYear()} IBRAHIM BELLO</span></footer>
+  <footer><b>IB· IBRAHIM BELLO</b><span>NETWORKS • SOFTWARE • SECURITY</span><span>BUILT WITH 🤍 • BUNGUDU, NIGERIA</span><a href="https://hashnode.com/@ibrahimbello" target="_blank" rel="noreferrer">Hashnode ↗</a><span>© {new Date().getFullYear()} IBRAHIM BELLO</span></footer>
  </main>
 }
